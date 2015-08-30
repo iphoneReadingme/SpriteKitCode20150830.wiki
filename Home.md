@@ -9,5 +9,4 @@ https://pragprog.com/book/pssprite/build-ios-games-with-sprite-kit
 Source Code for Build iOS Games with Sprite Kit
 https://pragprog.com/titles/pssprite/source_code
 
-![cover image](https://imagery.pragprog.com/products/396/pssprite.jpg?1393534456)
-
+![cover Image](https://imagery.pragprog.com/products/396/pssprite.jpg)
